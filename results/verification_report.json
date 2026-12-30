@@ -1,0 +1,364 @@
+{
+  "all_passed": true,
+  "proposed_model": "ms_eicfc",
+  "referee_hash_check": {
+    "passed": true,
+    "code_files_checked": 13,
+    "code_mismatches": [],
+    "dataset_mismatches": []
+  },
+  "missing_runs": [],
+  "nan_inf_failures": [],
+  "parameter_parity": {
+    "xor_standard": {
+      "dfa_cfn": 41602,
+      "proposed": 35970,
+      "ratio": 0.8646218931782126,
+      "passed": true
+    },
+    "xor_multiscale": {
+      "dfa_cfn": 41602,
+      "proposed": 35970,
+      "ratio": 0.8646218931782126,
+      "passed": true
+    },
+    "oscillator_multiscale": {
+      "dfa_cfn": 42118,
+      "proposed": 36355,
+      "ratio": 0.8631701410323377,
+      "passed": true
+    },
+    "walker2d_standard": {
+      "dfa_cfn": 45730,
+      "proposed": 39505,
+      "ratio": 0.8638749179969386,
+      "passed": true
+    },
+    "walker2d_bursty": {
+      "dfa_cfn": 45730,
+      "proposed": 39505,
+      "ratio": 0.8638749179969386,
+      "passed": true
+    },
+    "physionet2012": {
+      "dfa_cfn": 68482,
+      "proposed": 65442,
+      "ratio": 0.955608773108262,
+      "passed": true
+    }
+  },
+  "logged_runtime_parity": {
+    "xor_standard": {
+      "dfa_epoch_sec": 7.229410133847961,
+      "proposed_epoch_sec": 5.980267643516068,
+      "ratio": 0.8272137744013953,
+      "passed": true
+    },
+    "xor_multiscale": {
+      "dfa_epoch_sec": 4.949648878731983,
+      "proposed_epoch_sec": 5.975594105403841,
+      "ratio": 1.207276364810485,
+      "passed": true
+    },
+    "oscillator_multiscale": {
+      "dfa_epoch_sec": 7.96935817390995,
+      "proposed_epoch_sec": 8.560321802043315,
+      "ratio": 1.0741544821097462,
+      "passed": true
+    },
+    "walker2d_standard": {
+      "dfa_epoch_sec": 11.170688017660032,
+      "proposed_epoch_sec": 11.344034703203956,
+      "ratio": 1.0155179954242635,
+      "passed": true
+    },
+    "walker2d_bursty": {
+      "dfa_epoch_sec": 4.6576318041166145,
+      "proposed_epoch_sec": 4.6271703480065725,
+      "ratio": 0.993459883178589,
+      "passed": true
+    },
+    "physionet2012": {
+      "dfa_epoch_sec": 11.498394173746679,
+      "proposed_epoch_sec": 13.19544260799563,
+      "ratio": 1.147590038104945,
+      "passed": true
+    }
+  },
+  "isolated_runtime_parity": {
+    "xor_standard": {
+      "dfa_epoch_sec": 4.762865445314901,
+      "proposed_epoch_sec": 4.388968699203133,
+      "runtime_ratio": 0.921497520682731,
+      "passed": true
+    },
+    "xor_multiscale": {
+      "dfa_epoch_sec": 3.5251908867053316,
+      "proposed_epoch_sec": 4.396631359355752,
+      "runtime_ratio": 1.2472037687198478,
+      "passed": true
+    },
+    "oscillator_multiscale": {
+      "dfa_epoch_sec": 5.782069298436454,
+      "proposed_epoch_sec": 6.028376735935126,
+      "runtime_ratio": 1.0425984928207754,
+      "passed": true
+    },
+    "walker2d_standard": {
+      "dfa_epoch_sec": 6.048594229066566,
+      "proposed_epoch_sec": 7.0265408789969115,
+      "runtime_ratio": 1.1616816425262608,
+      "passed": true
+    },
+    "walker2d_bursty": {
+      "dfa_epoch_sec": 3.1687733185235993,
+      "proposed_epoch_sec": 3.497193965872284,
+      "runtime_ratio": 1.1036428340988755,
+      "passed": true
+    },
+    "physionet2012": {
+      "dfa_epoch_sec": 9.133191897501092,
+      "proposed_epoch_sec": 9.761887331902836,
+      "runtime_ratio": 1.0688363325174148,
+      "passed": true
+    }
+  },
+  "benchmark_success_criteria": {
+    "xor_standard": {
+      "cfc_2022": 0.9758999999999999,
+      "dfa_cfn": 0.59615,
+      "proposed": 0.9937000000000001,
+      "strict_beat_both": true,
+      "passed": true
+    },
+    "xor_multiscale": {
+      "cfc_2022": 0.5022,
+      "dfa_cfn": 0.50785,
+      "proposed": 0.9999500000000001,
+      "strict_beat_both": true,
+      "passed": true
+    },
+    "oscillator_multiscale": {
+      "cfc_2022": 0.011220530218914535,
+      "dfa_cfn": 0.13607862989839875,
+      "proposed": 0.004175654807843073,
+      "strict_beat_both": true,
+      "passed": true
+    },
+    "walker2d_standard": {
+      "cfc_2022": 0.7566066644609836,
+      "dfa_cfn": 0.8554266799799525,
+      "proposed": 0.7555584928124827,
+      "strict_beat_both": true,
+      "passed": true
+    },
+    "walker2d_bursty": {
+      "cfc_2022": 1.1856461360951083,
+      "dfa_cfn": 1.3105940195582413,
+      "proposed": 1.1407833950345623,
+      "strict_beat_both": true,
+      "passed": true
+    },
+    "physionet2012": {
+      "cfc_2022": 0.8294696868267628,
+      "dfa_cfn": 0.8301293832690272,
+      "proposed": 0.830387419515817,
+      "strict_beat_both": true,
+      "passed": true
+    }
+  },
+  "summary": {
+    "xor_standard": {
+      "cfc_2022": {
+        "n_seeds": 5,
+        "primary_metric": "accuracy",
+        "mean": 0.9758999999999999,
+        "std": 0.007605261336732626,
+        "aux_mean": 0.9982203359320936,
+        "aux_std": 0.001362626342264529,
+        "param_count": 41602,
+        "logged_epoch_sec": 3.8724147779759917
+      },
+      "dfa_cfn": {
+        "n_seeds": 5,
+        "primary_metric": "accuracy",
+        "mean": 0.59615,
+        "std": 0.0033563372893676727,
+        "aux_mean": 0.6575041701501254,
+        "aux_std": 0.00216623223065714,
+        "param_count": 41602,
+        "logged_epoch_sec": 7.229410133847961
+      },
+      "ms_eicfc": {
+        "n_seeds": 5,
+        "primary_metric": "accuracy",
+        "mean": 0.9937000000000001,
+        "std": 0.001041633332799995,
+        "aux_mean": 0.9998839458220494,
+        "aux_std": 4.0138522608366495e-05,
+        "param_count": 35970,
+        "logged_epoch_sec": 5.980267643516068
+      }
+    },
+    "xor_multiscale": {
+      "cfc_2022": {
+        "n_seeds": 5,
+        "primary_metric": "accuracy",
+        "mean": 0.5022,
+        "std": 0.0030757112998459225,
+        "aux_mean": 0.5044355673427998,
+        "aux_std": 0.005554287075760594,
+        "param_count": 41602,
+        "logged_epoch_sec": 4.430005015164021
+      },
+      "dfa_cfn": {
+        "n_seeds": 5,
+        "primary_metric": "accuracy",
+        "mean": 0.50785,
+        "std": 0.006860393574715652,
+        "aux_mean": 0.5109740377278487,
+        "aux_std": 0.008981247411202093,
+        "param_count": 41602,
+        "logged_epoch_sec": 4.949648878731983
+      },
+      "ms_eicfc": {
+        "n_seeds": 5,
+        "primary_metric": "accuracy",
+        "mean": 0.9999500000000001,
+        "std": 9.999999999998899e-05,
+        "aux_mean": 0.9999992999656984,
+        "aux_std": 1.4000686033632802e-06,
+        "param_count": 35970,
+        "logged_epoch_sec": 5.975594105403841
+      }
+    },
+    "oscillator_multiscale": {
+      "cfc_2022": {
+        "n_seeds": 5,
+        "primary_metric": "mse",
+        "mean": 0.011220530218914535,
+        "std": 0.00040805751941961845,
+        "aux_mean": 0.12139327116885515,
+        "aux_std": 0.002208047451583968,
+        "param_count": 41923,
+        "logged_epoch_sec": 6.458076658030009
+      },
+      "dfa_cfn": {
+        "n_seeds": 5,
+        "primary_metric": "mse",
+        "mean": 0.13607862989839875,
+        "std": 0.004831891655976645,
+        "aux_mean": 0.42275334714431717,
+        "aux_std": 0.007463182420078254,
+        "param_count": 42118,
+        "logged_epoch_sec": 7.96935817390995
+      },
+      "ms_eicfc": {
+        "n_seeds": 5,
+        "primary_metric": "mse",
+        "mean": 0.004175654807843073,
+        "std": 4.78156066927013e-05,
+        "aux_mean": 0.07406532128070778,
+        "aux_std": 0.00042467498644494986,
+        "param_count": 36355,
+        "logged_epoch_sec": 8.560321802043315
+      }
+    },
+    "walker2d_standard": {
+      "cfc_2022": {
+        "n_seeds": 5,
+        "primary_metric": "mse",
+        "mean": 0.7566066644609836,
+        "std": 0.004963027198803991,
+        "aux_mean": 0.2767330365439589,
+        "aux_std": 0.000905992386551248,
+        "param_count": 44625,
+        "logged_epoch_sec": 7.380701637088096
+      },
+      "dfa_cfn": {
+        "n_seeds": 5,
+        "primary_metric": "mse",
+        "mean": 0.8554266799799525,
+        "std": 0.00751043264570945,
+        "aux_mean": 0.2942493198053777,
+        "aux_std": 0.0012914546033800762,
+        "param_count": 45730,
+        "logged_epoch_sec": 11.170688017660032
+      },
+      "ms_eicfc": {
+        "n_seeds": 5,
+        "primary_metric": "mse",
+        "mean": 0.7555584928124827,
+        "std": 0.0042600635625698585,
+        "aux_mean": 0.2765416657907929,
+        "aux_std": 0.0007796692953487259,
+        "param_count": 39505,
+        "logged_epoch_sec": 11.344034703203956
+      }
+    },
+    "walker2d_bursty": {
+      "cfc_2022": {
+        "n_seeds": 5,
+        "primary_metric": "mse",
+        "mean": 1.1856461360951083,
+        "std": 0.00875510964169707,
+        "aux_mean": 0.3457884282506064,
+        "aux_std": 0.0012762709029269974,
+        "param_count": 44625,
+        "logged_epoch_sec": 3.501650885269998
+      },
+      "dfa_cfn": {
+        "n_seeds": 5,
+        "primary_metric": "mse",
+        "mean": 1.3105940195582413,
+        "std": 0.013872209331791237,
+        "aux_mean": 0.36354980089961036,
+        "aux_std": 0.0019187062311353054,
+        "param_count": 45730,
+        "logged_epoch_sec": 4.6576318041166145
+      },
+      "ms_eicfc": {
+        "n_seeds": 5,
+        "primary_metric": "mse",
+        "mean": 1.1407833950345623,
+        "std": 0.006022316042008586,
+        "aux_mean": 0.3391844666562695,
+        "aux_std": 0.0008941572522537849,
+        "param_count": 39505,
+        "logged_epoch_sec": 4.6271703480065725
+      }
+    },
+    "physionet2012": {
+      "cfc_2022": {
+        "n_seeds": 5,
+        "primary_metric": "roc_auc",
+        "mean": 0.8294696868267628,
+        "std": 0.0012558650705951618,
+        "aux_mean": 0.8294696868267628,
+        "aux_std": 0.0012558650705951618,
+        "param_count": 68482,
+        "logged_epoch_sec": 12.86860311349766
+      },
+      "dfa_cfn": {
+        "n_seeds": 5,
+        "primary_metric": "roc_auc",
+        "mean": 0.8301293832690272,
+        "std": 0.004214951177796433,
+        "aux_mean": 0.8301293832690272,
+        "aux_std": 0.004214951177796433,
+        "param_count": 68482,
+        "logged_epoch_sec": 11.498394173746679
+      },
+      "ms_eicfc": {
+        "n_seeds": 5,
+        "primary_metric": "roc_auc",
+        "mean": 0.830387419515817,
+        "std": 0.0045459964790905225,
+        "aux_mean": 0.830387419515817,
+        "aux_std": 0.0045459964790905225,
+        "param_count": 65442,
+        "logged_epoch_sec": 13.19544260799563
+      }
+    }
+  }
+}

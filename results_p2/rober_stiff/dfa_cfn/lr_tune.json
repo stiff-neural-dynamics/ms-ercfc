@@ -1,0 +1,25 @@
+{
+  "benchmark": "rober_stiff",
+  "model": "dfa_cfn",
+  "tune_seed": 42,
+  "val_tune_epochs": 40,
+  "selected_lr": 0.003,
+  "best_val_nrmse": 0.08017006291093537,
+  "trials": [
+    {
+      "lr": 0.001,
+      "best_val_nrmse": 0.1806516992788674,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.003,
+      "best_val_nrmse": 0.08017006291093537,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.01,
+      "best_val_nrmse": 0.21415207496334832,
+      "nan_inf_events": 0
+    }
+  ]
+}

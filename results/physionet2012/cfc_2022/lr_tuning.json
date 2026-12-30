@@ -1,0 +1,25 @@
+{
+  "benchmark": "physionet2012",
+  "model": "cfc_2022",
+  "tune_seed": 42,
+  "tune_epochs": 20,
+  "selected_lr": 0.001,
+  "best_val_primary": 0.8497126969416127,
+  "trials": [
+    {
+      "lr": 0.001,
+      "best_val_primary": 0.8497126969416127,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.003,
+      "best_val_primary": 0.8431139944392957,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.01,
+      "best_val_primary": 0.807377201112141,
+      "nan_inf_events": 0
+    }
+  ]
+}

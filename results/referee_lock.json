@@ -1,0 +1,161 @@
+{
+  "locked_at_utc": "2026-12-28T04:12:56.385106+00:00",
+  "fixed_seeds": [
+    42,
+    137,
+    256,
+    1024,
+    2025
+  ],
+  "max_param_ratio": 1.05,
+  "max_runtime_ratio": 1.25,
+  "code_sha256": {
+    "reference/torch_cfc_DFA.py": "8b73edf8525618fa5b315643536f67bda8322520220f719cea872b250472c0cf",
+    "reference/Hasani_2022_CfC.pdf": "7beacd1d012d9a68f35e5b3b1906d0b160a1672936748f194416879693894d1e",
+    ".gitignore": "703372204da5e6dbc34eba454d8288bd55afc751cbcabdde8b20eee45863c834",
+    "src/models/base.py": "8d59c91f4830d6a26e88c5504b4fa8f9e811c3626cfd0e41bdca86afa169cd17",
+    "src/benchmark/__init__.py": "dfc47d17e20159db838cca8f037d1d0fb747ab3a2cd36b4ec8f7ab5cbfb62081",
+    "src/benchmark/config.py": "c483a89edfe98efdc48bb5256b99b1071f93ad23ce2055a2912b670af0460239",
+    "src/benchmark/metrics.py": "3361caeb4df2633ddfbe8f9541c7a5149bb1d43187cdd517f074aebd759f0e1e",
+    "src/benchmark/tier1_xor.py": "e83b44877d5ff5838edc807a164756441d115797aa57dd89d2d544d76d66fa63",
+    "src/benchmark/tier1_oscillator.py": "ba3a8ea1ab440d8030906cecc38df2bb87dda692c4125e300d95211a6788e1c8",
+    "src/benchmark/tier2_walker2d.py": "fdc57d1db66685f6f09506ff37e8cb68389f58e2729ca7632b1df2644bf7ba94",
+    "src/benchmark/tier2_physionet.py": "22d1663493b3e8a2d5363db9e5cf473facb100669a5523272eb26de9abcce9e0",
+    "src/benchmark/diagnostics.py": "1f3e25da22f1d52cd8e25ddaf6053f1b7754ada9a5c5f288ba3b5e3489499186",
+    "src/benchmark/runner.py": "caab81e79d52ecdf7978fad2b4339279761b09aca2b316724652f676909936ee"
+  },
+  "dataset_sha256": {
+    "xor_standard": {
+      "train": {
+        "num_samples": 16000,
+        "sha256": "5474a33c753f66f46578f979d167fb64e2066142366193cf106e4956652345d4"
+      },
+      "val": {
+        "num_samples": 2000,
+        "sha256": "87bdf90813cdba2929d419e7b6ec96b8e700c807b8c32eb9f1422265e2f59599"
+      },
+      "test": {
+        "num_samples": 4000,
+        "sha256": "78a9d1f09070367dcbe76bbd6c6e7554dc410e71fbc09e1dc8f7ffadb81e18c8"
+      },
+      "test_5x_finer": {
+        "num_samples": 4000,
+        "sha256": "58523c6060ccd0f3c5eedbaced5626fed899fbccc7e2946a0a9949e1690fd358"
+      },
+      "test_5x_coarser": {
+        "num_samples": 4000,
+        "sha256": "5cb941409fa7462e0adf8cd284c0942ea75903e32cce5a851ba6031fc2ca2aab"
+      }
+    },
+    "xor_multiscale": {
+      "train": {
+        "num_samples": 16000,
+        "sha256": "87d32066498b888e52a258406902ccce686c3d782ac5623247a66396cb4ef386"
+      },
+      "val": {
+        "num_samples": 2000,
+        "sha256": "c77f7823ba0ce4be80a0ba69ae39fa8bdd70c45960cfc9551362dcdf832d587d"
+      },
+      "test": {
+        "num_samples": 4000,
+        "sha256": "e479138023107a8338747dae15230c34f4280543baddc8438fdc45aba43c9603"
+      },
+      "test_5x_finer": {
+        "num_samples": 4000,
+        "sha256": "bd794a0b863fe8320128eedb7d208e03a46debf78bef3659bf322a3b71cc53e0"
+      },
+      "test_5x_coarser": {
+        "num_samples": 4000,
+        "sha256": "ffc44f65f6d4522bed37bfbbfbe8cc046bad3d32c374661a67276e6c027d6307"
+      }
+    },
+    "oscillator_multiscale": {
+      "train": {
+        "num_samples": 6400,
+        "sha256": "31cced69b6771fdacc5b6d309c5496a7c27ccdec74ea85eb2fe377b590745c9d"
+      },
+      "val": {
+        "num_samples": 800,
+        "sha256": "4770bffb525cb5ccf18c46edfcd588b2cc32a773b4ddbf1b9766e3d5f26e71d8"
+      },
+      "test": {
+        "num_samples": 1600,
+        "sha256": "c633b02614cd0206f3b6fc0c7fac50203d1dcf855bc52d12e31b32b908bfc36f"
+      },
+      "test_5x_finer": {
+        "num_samples": 1600,
+        "sha256": "8dc37bf54c621375d1e8eb00045ee29ab879bf4a65ff4ff7f841925d6a500973"
+      },
+      "test_5x_coarser": {
+        "num_samples": 1600,
+        "sha256": "32eccd74459be5b1397864f4c0ec93695c4f4b3b468b515f86b733087ab98543"
+      }
+    },
+    "walker2d_standard": {
+      "train": {
+        "num_samples": 9684,
+        "sha256": "0fe8d0b34860677d2fcf27516a1dae40888fb9dced0292f543dab7bbbed1f248"
+      },
+      "val": {
+        "num_samples": 1272,
+        "sha256": "57e27e35fbea2e1f9b870f24ab7e1e817734d457945160d9789472d907f325fd"
+      },
+      "test": {
+        "num_samples": 1937,
+        "sha256": "c23cfc8e2b2acfba5ea282397131d182f99be9b9ab99088290070b9a72cc1030"
+      },
+      "test_5x_finer": {
+        "num_samples": 1937,
+        "sha256": "a483ce054fee6645f232eef9ad088e062da98084a31d9c6e0982ac8877294267"
+      },
+      "test_5x_coarser": {
+        "num_samples": 1937,
+        "sha256": "490d1a7fec78a4a4a6d2b68adcd53b57709f7a735695ec5deff73f964779114a"
+      }
+    },
+    "walker2d_bursty": {
+      "train": {
+        "num_samples": 3361,
+        "sha256": "ba161898d9a33f837167e82f48dd12228f2d8e9c7db268384f90262be30e1a1a"
+      },
+      "val": {
+        "num_samples": 448,
+        "sha256": "a2bbbd017b4ae7375628fd67bda113ed941c573bdeb0a7fac041c79875d3b717"
+      },
+      "test": {
+        "num_samples": 721,
+        "sha256": "b4fb0328b13173d96cc8c7ce208d5a2bcddeb400dc70bbc43f798203d1f2321c"
+      },
+      "test_5x_finer": {
+        "num_samples": 721,
+        "sha256": "e0b7734a8c5728d824824d869337273e0abe9278852e9db09521ede0b22aef5b"
+      },
+      "test_5x_coarser": {
+        "num_samples": 721,
+        "sha256": "b8c608256a57a980a06e0a9b153eea771360961b6b9b556b0860dfd474d2dcb9"
+      }
+    },
+    "physionet2012": {
+      "train": {
+        "num_samples": 2720,
+        "sha256": "b8bf97c7159d659f1a8b4baf0a53e7ee2a864fa229291b9acd90d01941e355a9"
+      },
+      "val": {
+        "num_samples": 480,
+        "sha256": "6a821b527457b3f71e04656aacc00a10b31716b9b0ea44b868a3a7bfaf6ee39e"
+      },
+      "test": {
+        "num_samples": 800,
+        "sha256": "07cdef70ad7751738266dcb733b5fbfb86eddc29f74651492734d458b4df8f61"
+      },
+      "test_5x_finer": {
+        "num_samples": 800,
+        "sha256": "07cdef70ad7751738266dcb733b5fbfb86eddc29f74651492734d458b4df8f61"
+      },
+      "test_5x_coarser": {
+        "num_samples": 800,
+        "sha256": "07cdef70ad7751738266dcb733b5fbfb86eddc29f74651492734d458b4df8f61"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "benchmark": "hh_stiff_forced",
+  "model": "ode_lstm",
+  "tune_seed": 42,
+  "val_tune_epochs": 35,
+  "selected_lr": 0.003,
+  "best_val_nrmse": 0.39345740932701045,
+  "trials": [
+    {
+      "lr": 0.001,
+      "best_val_nrmse": 0.44115376462889244,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.003,
+      "best_val_nrmse": 0.39345740932701045,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.01,
+      "best_val_nrmse": 0.400190348489036,
+      "nan_inf_events": 0
+    }
+  ]
+}

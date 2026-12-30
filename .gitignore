@@ -1,0 +1,21 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Raw datasets, archives & model checkpoints
+data/
+datasets/
+*.tar.gz
+*.tgz
+*.zip
+*.pth
+*.pt
+*.ckpt
+*.h5
+
+# OS & notebook cache
+.DS_Store
+.ipynb_checkpoints/

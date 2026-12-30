@@ -1,0 +1,25 @@
+{
+  "benchmark": "oscillator_multiscale",
+  "model": "cfc_2022",
+  "tune_seed": 42,
+  "tune_epochs": 20,
+  "selected_lr": 0.01,
+  "best_val_primary": 0.027936076426050935,
+  "trials": [
+    {
+      "lr": 0.001,
+      "best_val_primary": 0.04592818728083364,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.003,
+      "best_val_primary": 0.031555245276593376,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.01,
+      "best_val_primary": 0.027936076426050935,
+      "nan_inf_events": 0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "benchmark": "oscillator_multiscale",
+  "model": "ms_ercfc",
+  "tune_seed": 42,
+  "tune_epochs": 20,
+  "selected_lr": 0.01,
+  "best_val_primary": 0.005500201981226299,
+  "trials": [
+    {
+      "lr": 0.001,
+      "best_val_primary": 0.008857016153742847,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.003,
+      "best_val_primary": 0.006203919631601999,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.01,
+      "best_val_primary": 0.005500201981226299,
+      "nan_inf_events": 0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "benchmark": "rober_stiff",
+  "model": "cfc_2022",
+  "tune_seed": 42,
+  "val_tune_epochs": 40,
+  "selected_lr": 0.003,
+  "best_val_nrmse": 0.16218473676747072,
+  "trials": [
+    {
+      "lr": 0.001,
+      "best_val_nrmse": 0.19755740444311962,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.003,
+      "best_val_nrmse": 0.16218473676747072,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.01,
+      "best_val_nrmse": 0.4225797799098366,
+      "nan_inf_events": 0
+    }
+  ]
+}

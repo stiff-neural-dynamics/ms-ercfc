@@ -1,0 +1,25 @@
+{
+  "benchmark": "walker2d_bursty",
+  "model": "cfc_2022",
+  "tune_seed": 42,
+  "tune_epochs": 20,
+  "selected_lr": 0.01,
+  "best_val_primary": 1.2429718991064804,
+  "trials": [
+    {
+      "lr": 0.001,
+      "best_val_primary": 1.7053446513851551,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.003,
+      "best_val_primary": 1.3183029572993892,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.01,
+      "best_val_primary": 1.2429718991064804,
+      "nan_inf_events": 0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "benchmark": "vdp_stiff",
+  "model": "node_explicit",
+  "tune_seed": 42,
+  "val_tune_epochs": 35,
+  "selected_lr": 0.003,
+  "best_val_nrmse": 0.30364974800937594,
+  "trials": [
+    {
+      "lr": 0.001,
+      "best_val_nrmse": 0.31112270625297445,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.003,
+      "best_val_nrmse": 0.30364974800937594,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.01,
+      "best_val_nrmse": 0.31552126835636923,
+      "nan_inf_events": 0
+    }
+  ]
+}

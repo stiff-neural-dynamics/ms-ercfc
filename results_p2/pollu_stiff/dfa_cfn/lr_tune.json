@@ -1,0 +1,25 @@
+{
+  "benchmark": "pollu_stiff",
+  "model": "dfa_cfn",
+  "tune_seed": 42,
+  "val_tune_epochs": 40,
+  "selected_lr": 0.01,
+  "best_val_nrmse": 0.19739508956762958,
+  "trials": [
+    {
+      "lr": 0.001,
+      "best_val_nrmse": 0.5113106500355702,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.003,
+      "best_val_nrmse": 0.3559097938242394,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.01,
+      "best_val_nrmse": 0.19739508956762958,
+      "nan_inf_events": 0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "benchmark": "walker2d_bursty",
+  "model": "dfa_cfn",
+  "tune_seed": 42,
+  "tune_epochs": 20,
+  "selected_lr": 0.01,
+  "best_val_primary": 1.359302603723277,
+  "trials": [
+    {
+      "lr": 0.001,
+      "best_val_primary": 1.8364199015819738,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.003,
+      "best_val_primary": 1.5302687247245148,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.01,
+      "best_val_primary": 1.359302603723277,
+      "nan_inf_events": 0
+    }
+  ]
+}

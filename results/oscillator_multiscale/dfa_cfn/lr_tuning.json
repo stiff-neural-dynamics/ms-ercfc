@@ -1,0 +1,25 @@
+{
+  "benchmark": "oscillator_multiscale",
+  "model": "dfa_cfn",
+  "tune_seed": 42,
+  "tune_epochs": 20,
+  "selected_lr": 0.01,
+  "best_val_primary": 0.1536100513853931,
+  "trials": [
+    {
+      "lr": 0.001,
+      "best_val_primary": 0.21363285310380406,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.003,
+      "best_val_primary": 0.21079857695800439,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.01,
+      "best_val_primary": 0.1536100513853931,
+      "nan_inf_events": 0
+    }
+  ]
+}

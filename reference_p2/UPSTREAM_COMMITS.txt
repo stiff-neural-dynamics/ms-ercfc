@@ -1,0 +1,3 @@
+reference_p2/stiff_neural_ode | https://github.com/DENG-MIT/StiffNeuralODE.git | 95215b911b976f6ada7d99006dce5efd412952da
+reference_p2/stiff_pinn | https://github.com/DENG-MIT/Stiff-PINN.git | ec41e5e5702723113d5fd5dc082baa11a0e72499
+reference_p2/ode_lstms | https://github.com/mlech26l/ode-lstms.git | ad67a2a07fea2e97e47947d59f297e7eb1d2bd33

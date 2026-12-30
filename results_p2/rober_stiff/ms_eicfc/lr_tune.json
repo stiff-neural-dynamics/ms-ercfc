@@ -1,0 +1,25 @@
+{
+  "benchmark": "rober_stiff",
+  "model": "ms_eicfc",
+  "tune_seed": 42,
+  "val_tune_epochs": 40,
+  "selected_lr": 0.01,
+  "best_val_nrmse": 0.017999455164978386,
+  "trials": [
+    {
+      "lr": 0.001,
+      "best_val_nrmse": 0.06709569667666483,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.003,
+      "best_val_nrmse": 0.033620644311308956,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.01,
+      "best_val_nrmse": 0.017999455164978386,
+      "nan_inf_events": 0
+    }
+  ]
+}

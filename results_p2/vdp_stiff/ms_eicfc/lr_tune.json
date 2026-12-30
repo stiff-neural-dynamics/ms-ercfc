@@ -1,0 +1,25 @@
+{
+  "benchmark": "vdp_stiff",
+  "model": "ms_eicfc",
+  "tune_seed": 42,
+  "val_tune_epochs": 35,
+  "selected_lr": 0.01,
+  "best_val_nrmse": 0.1858027461044628,
+  "trials": [
+    {
+      "lr": 0.001,
+      "best_val_nrmse": 0.47451489026654115,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.003,
+      "best_val_nrmse": 0.26221304164678527,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.01,
+      "best_val_nrmse": 0.1858027461044628,
+      "nan_inf_events": 0
+    }
+  ]
+}

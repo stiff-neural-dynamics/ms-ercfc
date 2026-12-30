@@ -1,0 +1,25 @@
+{
+  "benchmark": "hh_stiff_forced",
+  "model": "ms_ercfc_no_wide_spec",
+  "tune_seed": 42,
+  "val_tune_epochs": 35,
+  "selected_lr": 0.01,
+  "best_val_nrmse": 0.2843043356843271,
+  "trials": [
+    {
+      "lr": 0.001,
+      "best_val_nrmse": 0.4652357032694905,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.003,
+      "best_val_nrmse": 0.30817066160858286,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.01,
+      "best_val_nrmse": 0.2843043356843271,
+      "nan_inf_events": 0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "benchmark": "walker2d_standard",
+  "model": "ms_ercfc",
+  "tune_seed": 42,
+  "tune_epochs": 20,
+  "selected_lr": 0.01,
+  "best_val_primary": 0.7718750728290779,
+  "trials": [
+    {
+      "lr": 0.001,
+      "best_val_primary": 1.0209686029689073,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.003,
+      "best_val_primary": 0.9012802733020311,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.01,
+      "best_val_primary": 0.7718750728290779,
+      "nan_inf_events": 0
+    }
+  ]
+}

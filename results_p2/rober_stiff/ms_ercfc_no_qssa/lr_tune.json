@@ -1,0 +1,25 @@
+{
+  "benchmark": "rober_stiff",
+  "model": "ms_ercfc_no_qssa",
+  "tune_seed": 42,
+  "val_tune_epochs": 40,
+  "selected_lr": 0.01,
+  "best_val_nrmse": 0.015242779802449875,
+  "trials": [
+    {
+      "lr": 0.001,
+      "best_val_nrmse": 0.05072878420472846,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.003,
+      "best_val_nrmse": 0.02860704818712115,
+      "nan_inf_events": 0
+    },
+    {
+      "lr": 0.01,
+      "best_val_nrmse": 0.015242779802449875,
+      "nan_inf_events": 0
+    }
+  ]
+}
